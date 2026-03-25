@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/index.jsx", "app/GetStarted.jsx", "app/(root)/auth/Login.jsx", "app/(root)/auth/signup.jsx", "app/(root)/_layout.jsx"  ]
 }
